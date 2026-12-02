@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.claude.visuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ParticleManagerMixin",
+    "GameRendererMixin",
+    "InGameOverlayRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
